@@ -12,6 +12,7 @@ const LandingPage = ({ query }) => {
             <TopSection query={query} />
             <ComprehensiveSupport query={query} />
             <VideoCaraousel />
+            <div className="h-[15vh]"/>
             <SetsApart />
             <WhyGermany query={query} />
             <FAQ query={query} />
